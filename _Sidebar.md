@@ -1,1 +1,2 @@
-[Installation](install.MD)
+[Installation](install)
+[build guide](build)
